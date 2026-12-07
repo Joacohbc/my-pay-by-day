@@ -5804,46 +5804,64 @@ export interface components {
             value?: number;
             isPresent?: boolean;
             undefined?: boolean;
+            null?: boolean;
+            nonNull?: boolean;
         };
         JsonNullableCategoryDto: {
             value?: components["schemas"]["CategoryDto"];
             isPresent?: boolean;
             undefined?: boolean;
+            null?: boolean;
+            nonNull?: boolean;
         };
         JsonNullableEventType: {
             value?: components["schemas"]["EventType"];
             isPresent?: boolean;
             undefined?: boolean;
+            null?: boolean;
+            nonNull?: boolean;
         };
         JsonNullableListLong: {
             value?: number[];
             isPresent?: boolean;
             undefined?: boolean;
+            null?: boolean;
+            nonNull?: boolean;
         };
         JsonNullableListTagDto: {
             value?: components["schemas"]["TagDto"][];
             isPresent?: boolean;
             undefined?: boolean;
+            null?: boolean;
+            nonNull?: boolean;
         };
         JsonNullableListTimePeriodBudgetDto: {
             value?: components["schemas"]["TimePeriodBudgetDto"][];
             isPresent?: boolean;
             undefined?: boolean;
+            null?: boolean;
+            nonNull?: boolean;
         };
         JsonNullableLocalDateTime: {
             value?: components["schemas"]["LocalDateTime"];
             isPresent?: boolean;
             undefined?: boolean;
+            null?: boolean;
+            nonNull?: boolean;
         };
         JsonNullablePatchTransactionDto: {
             value?: components["schemas"]["PatchTransactionDto"];
             isPresent?: boolean;
             undefined?: boolean;
+            null?: boolean;
+            nonNull?: boolean;
         };
         JsonNullableString: {
             value?: string;
             isPresent?: boolean;
             undefined?: boolean;
+            null?: boolean;
+            nonNull?: boolean;
         };
         LineItemDto: {
             financeNode?: components["schemas"]["FinanceNodeRef"];
