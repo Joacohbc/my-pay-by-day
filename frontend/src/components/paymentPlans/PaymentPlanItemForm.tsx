@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { useForm, Controller, useWatch, type FieldErrors } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod/v4';
+import type { TFunction } from 'i18next';
 import { useTranslation } from 'react-i18next';
 import { useAlert } from '@/contexts/AlertContext';
 import type {
@@ -134,7 +135,7 @@ export function PaymentPlanItemForm({
   const handleConfirmEvent = async (ids: Set<number>) => {
     const id = Array.from(ids)[0];
 
-    let event: FinanceEvent | null = null;
+    let event: FinanceEvent | null;
     try {
       event = id != null ? await eventsService.getById(id) : null;
     } catch (error) {
@@ -351,7 +352,7 @@ export function PaymentPlanItemForm({
 }
 
 function describeWindow(
-  t: (key: string, options?: Record<string, string>) => string,
+  t: TFunction,
   isGroup: boolean,
   planStartDate?: string,
   planEndDate?: string

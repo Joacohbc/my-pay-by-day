@@ -74,7 +74,7 @@ export function MultimediaPreviewer({ fileId, fileName, onClose }: MultimediaPre
 
   const contentUrl = filesService.getContentUrl(fileId);
 
-  let content = null;
+  let content: React.ReactNode;
   const isImage = fileDetails?.mimeType.startsWith('image/');
 
   if (loading) {

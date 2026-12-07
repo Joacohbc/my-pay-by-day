@@ -685,8 +685,8 @@ function ActivityRow({ step, isLast, status }: { step: AgentTaskStep; isLast: bo
   const isUser = step.type === 'USER';
   const isRunningLast = isLast && (status === 'RUNNING' || status === 'RETRYING');
   
-  let iconName = 'check_circle';
-  let iconClass = 'text-dn-success bg-dn-success/10 border-dn-success/20';
+  let iconName: string;
+  let iconClass: string;
   
   if (isUser) {
     iconName = 'person';

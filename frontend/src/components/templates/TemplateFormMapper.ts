@@ -1,3 +1,4 @@
+import type { TFunction } from 'i18next';
 import { z } from 'zod/v4';
 import {
   nameField,
@@ -15,7 +16,7 @@ const lineItemSchema = z.object({
   amount: z.string(),
 });
 
-export function buildSchema(t: (key: string, options?: Record<string, unknown>) => string, minItems = 0, maxItems?: number) {
+export function buildSchema(t: TFunction, minItems = 0, maxItems?: number) {
   return z
     .object({
       name: nameField(t),
