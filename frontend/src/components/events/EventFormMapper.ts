@@ -1,3 +1,4 @@
+import type { TFunction } from 'i18next';
 import { z } from 'zod/v4';
 import type { CreateEventDto, PatchEventDto, FinanceEvent, CreateTransactionDto, EventType, FinanceEventDraftInputDto, FileDto } from '@/models';
 import { toLocalDateTimeString, getCurrency, getLocalizedNow, recordedEventCurrency } from '@/lib/format';
@@ -51,7 +52,7 @@ export function buildFormDefaults(defaultValues?: Partial<FinanceEvent>): FormVa
 
 // ─── Schema ──────────────────────────────────────────────────────────────────
 
-export function buildSchema(t: (key: string, options?: Record<string, unknown>) => string, minItems = 2, maxItems?: number) {
+export function buildSchema(t: TFunction, minItems = 2, maxItems?: number) {
   const lineItemSchema = z.object({
     nodeId: z.string().min(1, t('eventForm.nodeRequired')),
     amount: z.string().refine((v) => !isNaN(Number(v)) && Number(v) !== 0, {

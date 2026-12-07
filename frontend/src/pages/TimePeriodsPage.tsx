@@ -151,8 +151,8 @@ export function TimePeriodsPage() {
 
     // Sort
     list = [...list].sort((a, b) => {
-      let va = '';
-      let vb = '';
+      let va: string;
+      let vb: string;
       if (sortField === 'name') { va = a.name.toLowerCase(); vb = b.name.toLowerCase(); }
       else if (sortField === 'endDate') { va = a.endDate; vb = b.endDate; }
       else { va = a.startDate; vb = b.startDate; }
@@ -213,7 +213,7 @@ export function TimePeriodsPage() {
       : undefined;
 
     // Auto: persist computed sum. Fixed: persist user-entered numeric value. None: persist null.
-    let effectiveBudgetLimit: number | null = null;
+    let effectiveBudgetLimit: number | null;
     if (values.budgetLimitMode === 'auto') {
       effectiveBudgetLimit = computedBudgetSum > 0 ? computedBudgetSum : null;
     } else if (values.budgetLimitMode === 'fixed') {

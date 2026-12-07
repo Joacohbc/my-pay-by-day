@@ -1,4 +1,5 @@
 import { useState, useMemo, useEffect } from 'react';
+import type { TFunction } from 'i18next';
 import { useTranslation } from 'react-i18next';
 import { useQuery } from '@tanstack/react-query';
 import { useMergeEvents } from '@/hooks/useEvents';
@@ -379,7 +380,7 @@ function ConfigureGroupingStep({
   onToggleNode: (id: number) => void;
   onBack: () => void;
   onNext: () => void;
-  t: (key: string, opts?: Record<string, unknown>) => string;
+  t: TFunction;
 }) {
   return (
     <>
@@ -446,7 +447,7 @@ function ConfigureMetaStep({
   onToggleTag: (id: number) => void;
   onBack: () => void;
   onNext: () => void;
-  t: (key: string, opts?: Record<string, unknown>) => string;
+  t: TFunction;
 }) {
   return (
     <>
@@ -594,7 +595,7 @@ function MergeConfirmStep({
   isPending: boolean;
   onBack: () => void;
   onConfirm: () => void;
-  t: (key: string, opts?: Record<string, unknown>) => string;
+  t: TFunction;
 }) {
   const canConfirm = preview?.valid === true && !isPending;
 
@@ -650,7 +651,7 @@ function MergePreviewResult({
   isLoading: boolean;
   errorMessage: string | undefined;
   nodeNameOf: (lineItem: FinanceLineItem) => string;
-  t: (key: string, opts?: Record<string, unknown>) => string;
+  t: TFunction;
 }) {
   if (isLoading) {
     return (

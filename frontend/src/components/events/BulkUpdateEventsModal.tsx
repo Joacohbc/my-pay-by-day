@@ -1,4 +1,5 @@
 import { useState, useMemo, useRef } from 'react';
+import type { TFunction } from 'i18next';
 import { useTranslation } from 'react-i18next';
 import { useEvents, useBulkUpdateEvents } from '@/hooks/useEvents';
 import { useCategories } from '@/hooks/useCategories';
@@ -268,7 +269,7 @@ function ConfigureStep({
   onToggleTag: (id: number) => void;
   onBack: () => void;
   onNext: () => void;
-  t: (key: string, opts?: Record<string, unknown>) => string;
+  t: TFunction;
 }) {
   const activeCats = categories.filter((c) => !c.archived);
   const activeTags = tags.filter((tag) => !tag.archived);
@@ -408,7 +409,7 @@ function ConfirmStep({
   isPending: boolean;
   onBack: () => void;
   onConfirm: () => void;
-  t: (key: string, opts?: Record<string, unknown>) => string;
+  t: TFunction;
 }) {
   const selectedTagNames = tags.filter((tag) => selectedTagIds.has(tag.id)).map((tag) => tag.name);
 

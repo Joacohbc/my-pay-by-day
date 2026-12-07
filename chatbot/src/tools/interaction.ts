@@ -1,4 +1,4 @@
-import { tool, type ModelMessage, type ToolCallOptions } from 'ai';
+import { tool, type ModelMessage } from 'ai';
 import { z } from 'zod';
 import { stringifiedArray } from '@/bot/dto.js';
 import type { KindedToolSet } from '@/tools/types.js';
@@ -66,7 +66,7 @@ export function buildInteractionTools(): KindedToolSet {
           'For "CHOICE", the UI always shows a free-text field next to the options, so the user can already type ' +
           'their own answer at any time — never add an option like "Other" or "Enter your own" to the options list.',
         inputSchema: askUserInputSchema,
-        execute: async (input, options: ToolCallOptions) => ({
+        execute: async (input, options) => ({
           question: input.question,
           answer: findAnswer(options.messages, options.toolCallId),
         }),
