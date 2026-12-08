@@ -1,35 +1,28 @@
 <h1 align="center">My Pay By Day</h1>
 
 <p align="center">
-  Una aplicación web full-stack para gestionar y realizar un seguimiento de tus registros de pago diarios. Toma el control de tus finanzas personales con una interfaz rápida y una arquitectura moderna, inteligente y robusta.
+  Aplicación web progresiva (PWA) full-stack, monousuario y autoalojada para gestionar finanzas personales con contabilidad por partida doble, presupuestos flexibles, multimoneda y asistente de IA.
 </p>
 
-## 🛠️ Built With
+## Stack tecnológico
 
-### Frontend
-[![React](https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB)](#)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](#)
-[![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=fff)](#)
-[![React Router](https://img.shields.io/badge/React_Router-CA4245?logo=react-router&logoColor=white)](#)
-[![React Query](https://img.shields.io/badge/React%20Query-FF4154?logo=reactquery&logoColor=fff)](#)
-[![Zustand](https://img.shields.io/badge/Zustand-432271?logo=zustand&logoColor=white)](#)
-[![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-EC5990?logo=reacthookform&logoColor=fff)](#)
-[![Zod](https://img.shields.io/badge/Zod-3068b7?logo=zod&logoColor=white)](#)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?logo=tailwind-css&logoColor=white)](#)
-[![i18next](https://img.shields.io/badge/i18next-26A69A?logo=i18next&logoColor=white)](#)
+- **Frontend (`frontend/`)**: React 19, TypeScript, Vite, Tailwind CSS, TanStack Query, Zustand, React Hook Form, Zod, `react-i18next`.
+- **Backend (`mypaybyday/`)**: Java 17, Quarkus 3, Hibernate ORM (Panache), SQLite, Flyway, MicroProfile OpenAPI, cifrado a nivel de campo.
+- **Chatbot IA (`chatbot/`)**: Node 22, TypeScript, Hono, Vercel AI SDK (OpenRouter y Google Vertex AI), `openapi-fetch`, SQLite.
+- **Infraestructura y observabilidad (`docker/`)**: Nginx Gateway, MarkItDown sidecar, Grafana Alloy, Loki y Grafana.
 
-### Backend & Database
-[![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white)](#)
-[![Quarkus](https://img.shields.io/badge/Quarkus-4695EB?logo=quarkus&logoColor=white)](#)
-[![Hibernate](https://img.shields.io/badge/Hibernate-59666C?logo=hibernate&logoColor=fff)](#)
-[![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?logo=sqlite&logoColor=white)](#)
-[![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?logo=openapiinitiative&logoColor=white)](#)
+## Documentación
 
-### Artificial Intelligence
-[![LangChain](https://img.shields.io/badge/LangChain-1c3c3c.svg?logo=langchain&logoColor=white)](#)
-[![OpenRouter](https://img.shields.io/badge/OpenRouter-94A3B8?logo=openrouter&logoColor=fff)](#)
+Toda la documentación técnica y operativa vive en `.docs/`:
 
-### DevOps, Testing & Tools
-[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](#)
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white)](#)
-[![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white)](#)
+- [Producto y flujos funcionales](.docs/product.md)
+- [Arquitectura y decisiones (D1–D12)](.docs/architecture.md)
+- [Modelo de dominio y migraciones](.docs/domain-model.md)
+- [Glosario de dominio](.docs/context.md)
+- [Servicio de IA y contratos del chatbot](.docs/ai-chatbot.md)
+- [Sistema de diseño](.docs/design.md)
+- [Entorno local, Docker e instalación](.docs/dev-environment.md)
+- [Pruebas y verificación](.docs/testing.md)
+- [Observabilidad y logging](.docs/observability.md)
+- [Internacionalización (i18n)](.docs/i18n.md)
+- [Convenciones de código](.docs/code-conventions.md)
