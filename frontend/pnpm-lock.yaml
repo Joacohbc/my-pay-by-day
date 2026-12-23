@@ -104,7 +104,7 @@ importers:
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
       '@tailwindcss/vite':
         specifier: ^4.3.5
-        version: 4.3.5(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.2))
+        version: 4.3.5(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4))
       '@types/howler':
         specifier: ^2.2.13
         version: 2.2.13
@@ -122,7 +122,7 @@ importers:
         version: 2.0.0(@types/node@26.6.11)
       '@vitejs/plugin-react':
         specifier: ^6.3.1
-        version: 6.3.1(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.2))
+        version: 6.3.1(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4))
       autoprefixer:
         specifier: ^10.7.1
         version: 10.7.1(postcss@8.5.34)
@@ -155,10 +155,10 @@ importers:
         version: 8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       vite:
         specifier: ^8.4.1
-        version: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.2)
+        version: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4)
       vite-plugin-pwa:
         specifier: ^2.0.0
-        version: 2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.11))(supports-color@7.2.0)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.2))(workbox-build@7.4.1(@types/babel__core@7.20.5)(supports-color@7.2.0))(workbox-window@7.4.1)
+        version: 2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.11))(supports-color@7.2.0)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4))(workbox-build@7.4.1(@types/babel__core@7.20.5)(supports-color@7.2.0))(workbox-window@7.4.1)
 
 packages:
 
@@ -3142,8 +3142,8 @@ packages:
     resolution: {integrity: sha512-G13vtMYPT/J8A4X2SjdtBTphZlrp1gKv6hZiOjw14RCWg6GbHuQBGtjlx75xLbYV/wEc0D7G5K4rxKP/cXk8Bw==}
     engines: {node: '>=10'}
 
-  terser@5.51.2:
-    resolution: {integrity: sha512-bWnjSNscmuI+GJze6ZupnHP8G/cTcsJF+bXCeQknk2SHQsgbNJnLrqiH9jZ2W4STPVXH2mDKKRX3iwPhc9Cn/Q==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -4482,7 +4482,7 @@ snapshots:
     dependencies:
       serialize-javascript: 7.1.2
       smob: 1.6.2
-      terser: 5.51.2
+      terser: 5.51.4
     optionalDependencies:
       rollup: 4.64.12
 
@@ -4639,12 +4639,12 @@ snapshots:
       postcss-selector-parser: 7.2.1
       tailwindcss: 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.2))':
+  '@tailwindcss/vite@4.3.5(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       tailwindcss: 4.3.5
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.2)
+      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4)
 
   '@tanstack/query-async-storage-persister@5.108.5':
     dependencies:
@@ -4862,10 +4862,10 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@vitejs/plugin-react@6.3.1(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.2))':
+  '@vitejs/plugin-react@6.3.1(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.2)
+      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4)
 
   '@workflow/serde@4.1.0': {}
 
@@ -6757,7 +6757,7 @@ snapshots:
       type-fest: 0.16.0
       unique-string: 2.0.0
 
-  terser@5.51.2:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.19.0
@@ -6935,12 +6935,12 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.4
 
-  vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.11))(supports-color@7.2.0)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.2))(workbox-build@7.4.1(@types/babel__core@7.20.5)(supports-color@7.2.0))(workbox-window@7.4.1):
+  vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.11))(supports-color@7.2.0)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4))(workbox-build@7.4.1(@types/babel__core@7.20.5)(supports-color@7.2.0))(workbox-window@7.4.1):
     dependencies:
       debug: 4.4.3(supports-color@7.2.0)
       pretty-bytes: 6.1.1
       tinyglobby: 0.2.17
-      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.2)
+      vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4)
       workbox-build: 7.4.1(@types/babel__core@7.20.5)(supports-color@7.2.0)
       workbox-window: 7.4.1
     optionalDependencies:
@@ -6948,7 +6948,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.2):
+  vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(terser@5.51.4):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -6960,7 +6960,7 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.7.0
       napi-windows-process-start-time: 0.1.0
-      terser: 5.51.2
+      terser: 5.51.4
 
   which-boxed-primitive@1.1.1:
     dependencies:
